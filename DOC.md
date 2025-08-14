@@ -5,6 +5,28 @@ _Last updated: 2025-08-14T13:41:56Z_
 
 This document describes the public HTTP routes available in the Voice OTP backend.
 
+## Getting Started
+
+To use the Voice OTP Backend API, follow these steps:
+
+1. **Register an Account**  
+   Call the [`/register`](#post-register) endpoint with your email and password.  
+   You will receive an `account_uuid` and an activation code sent to your email.
+
+2. **Activate the Account**  
+   Use the [`/activate-account`](#post-activate-account) endpoint with your email and the 8-digit activation code you received.  
+   Your account will now be marked as active.
+
+3. **Top Up Account Credit**  
+   Create an invoice using the [`/create-invoice`](#post-create-invoice) endpoint.  
+   Complete the payment using the returned invoice URL.  
+   When the payment is confirmed (via callback), credits will be added to your account.
+
+4. **Start Sending OTPs**  
+   Retrieve your API key and secret with [`/get-api-key`](#post-get-api-key).  
+   Use them in the request headers to call [`/send-otp`](#post-send-otp) and start delivering voice OTPs to your users.
+
+
 ## Authentication
 
 All protected routes require API key headers:
