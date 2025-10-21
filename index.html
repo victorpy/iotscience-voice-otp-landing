@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Voice OTP Backend by IoTScience</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="static/styles.css">
 </head>
 <body>
   <header class="nav">
@@ -18,7 +18,7 @@
         <a href="#how">How it Works</a>
         <a href="#pricing">Pricing</a>
       </nav>
-      <a class="cta" href="https://github.com/victorpy/iotscience-voice-otp-landing/blob/main/DOC.md">Get Started</a>
+      <a class="cta" href="https://gist.github.com/victorpy/b8657537b6d8c0340bb504f9789a0e6c">Get Started</a>
     </div>
   </header>
 
@@ -28,7 +28,7 @@
       <h1>Secure & Reliable Voice OTP Delivery</h1>
       <p class="lead">A backend service designed for developers to easily integrate voice-based One-Time Password delivery with crypto payment support.</p>
       <div class="hero-cta">
-        <a href="https://github.com/victorpy/iotscience-voice-otp-landing/blob/main/DOC.md" class="btn primary">Start Now</a>
+        <a href="https://gist.github.com/victorpy/b8657537b6d8c0340bb504f9789a0e6c" class="btn primary">Start Now</a>
         <a href="#features" class="btn">Learn More</a>
       </div>
     </div>
@@ -49,7 +49,7 @@ Content-Type: application/json<br>
         </div>
         <div class="feature">
           <h3>Crypto Payments</h3>
-          <p>Accept USDT/USDC payments via our API for instant account top-ups.</p>
+          <p>We accept USDT/USDC payments via our API for instant account top-ups.</p>
         </div>
         <div class="feature">
           <h3>Developer Friendly</h3>
@@ -69,7 +69,7 @@ Content-Type: application/json<br>
         </div>
         <div class="step">
           <div class="n">2</div>
-          <p>Top up your account using USDT or USDC via our API.</p>
+          <p>Top up your account using USDT or USDC via our API. (Min top up 5 USD)</p>
         </div>
         <div class="step">
           <div class="n">3</div>
@@ -95,8 +95,16 @@ Content-Type: application/json<br>
 
   <footer class="footer">
     <div class="wrap">
-      &copy; Contact:admin@iotscience.in | 2025 IoTScience. All rights reserved.
+      &copy; Contact: admin@iotscience.in | 2025 IoTScience. All rights reserved.
     </div>
   </footer>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const footer = document.querySelector('.footer .wrap');
+      if (footer) {
+        footer.innerHTML = footer.innerHTML.replace(/\b20\d{2}\b/, new Date().getFullYear());
+      }
+    });
+  </script>
 </body>
 </html>
